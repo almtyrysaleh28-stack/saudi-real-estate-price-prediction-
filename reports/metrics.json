@@ -1,0 +1,71 @@
+{
+  "is_demo": false,
+  "load": {
+    "database": "database.db",
+    "sale_listings": 629013,
+    "sale_with_rent_period_set": 1110,
+    "top_segments": {
+      "أراضي-للبيع": 219766,
+      "فلل-للبيع": 219198,
+      "شقق-للبيع": 121442,
+      "عمائر-للبيع": 30412,
+      "دور-للبيع": 21428,
+      "استراحة-للبيع": 6379,
+      "بيت-للبيع": 4264,
+      "مزرعة-للبيع": 4070,
+      "محلات-للبيع": 2054
+    },
+    "residential_sale_listings": 366332,
+    "biggest_cities_left_out": {
+      "المزاحمية": 1578,
+      "احد رفيده": 748,
+      "ابو عريش": 681,
+      "حفر الباطن": 595,
+      "صفوى": 516,
+      "المجمعة": 470,
+      "محايل": 430,
+      "البكيرية": 271,
+      "الدوادمي": 271,
+      "البدائع": 227
+    }
+  },
+  "cleaning": {
+    "rows_input": 357029,
+    "duplicates_removed": 81445,
+    "invalid_price_area_or_location_removed": 1525,
+    "impossible_values_set_to_missing": 11,
+    "missing_values_imputed_with_median": 104533,
+    "price_outliers_removed": 8841,
+    "small_cities_removed": [
+      "Najran",
+      "Qatif",
+      "Yanbu"
+    ],
+    "rows_clean": 264913,
+    "rows_used_for_training": 100000
+  },
+  "models": {
+    "Linear Regression": {
+      "mae": 517173.32000908954,
+      "rmse": 2226120.2698665336,
+      "r2": -0.5518018175630162,
+      "mdape": 0.1886838830194339,
+      "cv_mae": 522451.258889274
+    },
+    "Random Forest": {
+      "mae": 236723.146433908,
+      "rmse": 575354.8614857413,
+      "r2": 0.8963401485732589,
+      "mdape": 0.0890819117455317,
+      "cv_mae": 247939.193994279
+    },
+    "Hist Gradient Boosting": {
+      "mae": 238195.0636841716,
+      "rmse": 540836.4993287622,
+      "r2": 0.9084051630042363,
+      "mdape": 0.09824720011218187,
+      "cv_mae": 244803.06616563536
+    }
+  },
+  "best_model": "Random Forest"
+}
