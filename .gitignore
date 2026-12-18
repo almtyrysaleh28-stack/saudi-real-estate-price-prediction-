@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# Raw data: never commit it (license + it contains advertisers' personal data)
+data/*
+!data/README.md
+database*
+*.db
+*.sqlite
+*.sqlite3
+db_report.txt

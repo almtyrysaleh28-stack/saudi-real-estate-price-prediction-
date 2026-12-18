@@ -1,0 +1,102 @@
+FILE: C:\Users\DELL\Downloads\database.db
+TABLES: ['Listings']
+
+======================================================================
+TABLE Listings: 810888 rows, 46 columns
+======================================================================
+
+COLUMNS (name | declared type | % null):
+  user_id | INTEGER | 0.0%
+  id | INTEGER | 0.0%
+  uri | VARCHAR(255) | 0.0%
+  title | VARCHAR(255) | 0.0%
+  price | INTEGER | 0.0%
+  content | TEXT | 0.2%
+  imgs | TEXT | 0.0%
+  refresh | INTEGER | 0.0%
+  category | INTEGER | 0.0%
+  beds | INTEGER | 36.5%
+  livings | INTEGER | 40.4%
+  wc | INTEGER | 40.6%
+  area | INTEGER | 0.1%
+  type | INTEGER | 67.4%
+  street_width | INTEGER | 11.0%
+  age | INTEGER | 34.5%
+  last_update | INTEGER | 0.0%
+  street_direction | INTEGER | 18.0%
+  ketchen | INTEGER | 45.1%
+  ac | INTEGER | 83.7%
+  furnished | INTEGER | 40.1%
+  location.lat | FLOAT | 0.0%
+  location.lng | FLOAT | 0.0%
+  path | VARCHAR(255) | 0.0%
+  user.review | FLOAT | 17.1%
+  user.img | VARCHAR(255) | 35.3%
+  user.name | VARCHAR(255) | 0.8%
+  user.phone | VARCHAR(255) | 0.0%
+  user.iam_verified | TINYINT(1) | 0.6%
+  user.rega_id | VARCHAR(255) | 54.2%
+  native.logo | VARCHAR(255) | 100.0%
+  native.title | VARCHAR(255) | 100.0%
+  native.image | VARCHAR(255) | 100.0%
+  native.description | TEXT | 100.0%
+  native.external_url | VARCHAR(255) | 100.0%
+  rent_period | INTEGER | 85.6%
+  city | VARCHAR(255) | 0.0%
+  city_id | INTEGER | 0.0%
+  district | VARCHAR(255) | 0.0%
+  district_id | INTEGER | 0.0%
+  width | INTEGER | 25.2%
+  length | INTEGER | 25.2%
+  advertiser_type | VARCHAR(255) | 21.1%
+  create_time | INTEGER | 0.0%
+  has_extended_details | TINYINT(1) | 81.4%
+  daily_rentable | TINYINT(1) | 38.9%
+
+NUMERIC COLUMNS (min | max | average):
+  user_id | 7 | 5108354 | 1,542,294.31
+  id | 4331 | 6583512 | 5,231,907.83
+  price | 0 | 100000050000 | 3,664,578.41
+  refresh | 0 | 1770664419 | 1,693,622,172.01
+  category | 1 | 24 | 4.45
+  beds | 0 | 108 | 4.19
+  livings | 0 | 7 | 1.65
+  wc | 0 | 7 | 3.62
+  area | 0 | 86000000 | 5,163.79
+  type | 0 | 4 | 1.34
+  street_width | 0 | 5020 | 21.84
+  age | 0 | 36 | 3.50
+  last_update | 1664775001 | 1770664521 | 1,693,771,338.98
+  street_direction | 0 | 10 | 3.31
+  ketchen | 0 | 1 | 0.91
+  ac | 0 | 1 | 0.56
+  furnished | 0 | 1 | 0.09
+  location.lat | -30.488082 | 37.506038 | 24.11
+  location.lng | -2.074926 | 51.613487 | 45.06
+  rent_period | 0 | 3 | 2.72
+  city_id | 1 | 97 | 33.89
+  district_id | 2 | 4436 | 1,506.09
+  width | 1 | 505233000 | 1,225.11
+  length | 1 | 987654000 | 2,099.85
+  create_time | 1415294130 | 1770664418 | 1,687,347,909.17
+
+SMALL CATEGORICAL COLUMNS (value: count):
+  livings: None: 327637, 1: 236015, 2: 122567, 3: 69774, 0: 30731, 4: 12953, 5: 10999, 6: 134, 7: 78
+  wc: None: 328887, 5: 175649, 3: 125247, 4: 82383, 2: 56171, 1: 37759, 0: 2752, 7: 1150, 6: 890
+  type: None: 546173, 1: 207641, 2: 27130, 3: 26569, 4: 3170, 0: 205
+  street_direction: 1: 166632, None: 145897, 2: 136514, 4: 114807, 3: 101926, 5: 39606, 6: 27785, 8: 26441, 7: 24476, 9: 19369, 10: 7362, 0: 73
+  ketchen: 1: 406433, None: 365610, 0: 38845
+  ac: None: 678968, 1: 73383, 0: 58537
+  furnished: 0: 441069, None: 325073, 1: 44746
+  rent_period: None: 694483, 3: 89313, 2: 22229, 1: 4411, 0: 452
+  advertiser_type: 'normal_marketer': 232035, 'exclusive_marketer': 205284, None: 170874, 'agent': 130706, 'owner': 71989
+  has_extended_details: None: 659660, 1: 151228
+  daily_rentable: 0: 495140, None: 315493, 1: 255
+
+SAMPLE ROWS (private columns hidden, long text cut):
+  user_id=10065 | id=4331 | uri=شارع-الياقوت-الدار-البيضاء-الرياض | title=أرض للبيع في شارع الياقوت, الدار البيضاء | price=1958400 | content=تجاريه ش ياقوت ٦٠ مساحه ٨١٦ تقريبا | imgs=["000000000_1627687178830.jpg"] | refresh=1672495809 | category=2 | beds=0 | livings=0 | wc=0 | area=816 | type=2 | street_width=60 | age=0 | last_update=1672495824 | street_direction=4 | ketchen=0 | ac=0 | furnished=0 | location.lat=24.54893 | location.lng=46.78139 | path=/أراضي-للبيع/الرياض/جنوب-الرياض/حي-الدار | native.logo=None | native.title=None | native.image=None | native.description=None | native.external_url=None | rent_period=0 | city=الرياض | city_id=21 | district=حي الدار البيضاء | district_id=424 | width=25 | length=32 | advertiser_type=None | create_time=1415294130 | has_extended_details=None | daily_rentable=0
+  user_id=11005 | id=4837 | uri=طريق-الملك-عبدالله-بن-عبدالعزيز-الفرعي-ا | title=أرض للبيع في طريق الملك عبدالله بن عبدال | price=15078000 | content=الارض على طريق الملك عبدالله على شارعين  | imgs=["000000000_1627687181813.jpg"] | refresh=1672040788 | category=2 | beds=0 | livings=0 | wc=0 | area=1077 | type=2 | street_width=80 | age=0 | last_update=1672040803 | street_direction=4 | ketchen=0 | ac=0 | furnished=0 | location.lat=24.75413 | location.lng=46.72482 | path=/أراضي-للبيع/الرياض/شمال-الرياض/حي-المغر | native.logo=None | native.title=None | native.image=None | native.description=None | native.external_url=None | rent_period=0 | city=الرياض | city_id=21 | district=حي المغرزات | district_id=566 | width=None | length=None | advertiser_type=None | create_time=1416054461 | has_extended_details=None | daily_rentable=0
+  user_id=8017 | id=5498 | uri=5-المملكة-العربية-السعودية-5498 | title=أرض للبيع في 5 المملكة العربية السعودية | price=8057700 | content=الارض استثماريه في محافظة البرك طريق جده | imgs=["506610555_1417214243205.jpg","50661055 | refresh=1671819056 | category=2 | beds=0 | livings=0 | wc=0 | area=23022 | type=3 | street_width=15 | age=0 | last_update=1671819056 | street_direction=3 | ketchen=0 | ac=0 | furnished=0 | location.lat=18.26872 | location.lng=41.51646 | path=/أراضي-للبيع/محايل/حي-الروضة/5-المملكة-ا | native.logo=None | native.title=None | native.image=None | native.description=None | native.external_url=None | rent_period=0 | city=محايل | city_id=92 | district=حي الروضة | district_id=4100 | width=None | length=None | advertiser_type=None | create_time=1417220044 | has_extended_details=None | daily_rentable=0
+  user_id=13810 | id=6520 | uri=شارع-Saher-Al-Garbee-St-ذهبان | title=أرض للإيجار في شارع الهزاعية, حي العشيري | price=50000 | content=السلام عليكم ورحمة الله وبركاته
+وكل عام  | imgs=["504121665_1418232181483.jpg","50412166 | refresh=1672190424 | category=15 | beds=0 | livings=0 | wc=0 | area=400 | type=3 | street_width=35 | age=0 | last_update=1672190424 | street_direction=4 | ketchen=0 | ac=0 | furnished=0 | location.lat=21.8922 | location.lng=39.12654 | path=/أراضي-للإيجار/جدة/شمال-جدة/حي-الرياض/شا | native.logo=None | native.title=None | native.image=None | native.description=None | native.external_url=None | rent_period=0 | city=جدة | city_id=66 | district=حي الرياض | district_id=3490 | width=20 | length=20 | advertiser_type=None | create_time=1418232587 | has_extended_details=None | daily_rentable=0
+  user_id=5234 | id=8847 | uri=طريق-الملك-خالد-حي-الثقبة-الخبر-الخبر-88 | title=أرض للبيع في طريق الملك خالد ، حي الثقبة | price=3000000 | content=ارض للبيع لبناء شقق فندقيه او عمارات سكن | imgs=["567772202_1632148243568.png","00005234 | refresh=1672253180 | category=2 | beds=0 | livings=0 | wc=0 | area=870 | type=3 | street_width=15 | age=0 | last_update=1672253180 | street_direction=7 | ketchen=0 | ac=0 | furnished=0 | location.lat=26.285235 | location.lng=50.180363 | path=/أراضي-للبيع/الخبر/حي-الثقبة/طريق-الملك- | native.logo=None | native.title=None | native.image=None | native.description=None | native.external_url=None | rent_period=0 | city=الخبر | city_id=12 | district=حي الثقبة | district_id=1060 | width=None | length=None | advertiser_type=None | create_time=1420232812 | has_extended_details=None | daily_rentable=0
