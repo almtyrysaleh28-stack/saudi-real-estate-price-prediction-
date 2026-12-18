@@ -1,6 +1,8 @@
 """Streamlit app: python -m streamlit run app.py"""
 import json
-
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import joblib
 import pandas as pd
 import streamlit as st
